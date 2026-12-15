@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-label="Hire-a-Mind: B2B AI hiring platform">
+<style>.t{font-family:'Inter Tight','Inter','Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif}</style>
+<rect width="1200" height="380" rx="18" fill="#F2E3C6"/>
+<clipPath id="c"><rect width="1200" height="380" rx="18"/></clipPath><g clip-path="url(#c)" opacity=".4">
+<circle cx="1240" cy="440" r="170" fill="none" stroke="#4A82EA" stroke-width="10" stroke-linecap="round" stroke-dasharray="40 12 22 10"/>
+<circle cx="1240" cy="440" r="204" fill="none" stroke="#4A82EA" stroke-width="10" stroke-linecap="round" stroke-dasharray="47 12 25 10"/>
+<circle cx="1240" cy="440" r="238" fill="none" stroke="#4A82EA" stroke-width="10" stroke-linecap="round" stroke-dasharray="54 12 28 10"/>
+<circle cx="1240" cy="440" r="272" fill="none" stroke="#4A82EA" stroke-width="10" stroke-linecap="round" stroke-dasharray="61 12 31 10"/>
+<circle cx="1240" cy="440" r="306" fill="none" stroke="#4A82EA" stroke-width="10" stroke-linecap="round" stroke-dasharray="68 12 34 10"/>
+<circle cx="1240" cy="440" r="340" fill="none" stroke="#4A82EA" stroke-width="10" stroke-linecap="round" stroke-dasharray="75 12 37 10"/>
+<circle cx="1240" cy="440" r="374" fill="none" stroke="#4A82EA" stroke-width="10" stroke-linecap="round" stroke-dasharray="82 12 40 10"/>
+</g>
+<text class="t" x="56" y="70" font-size="15" font-weight="600" letter-spacing="1.6" fill="#0B3AA4">INUMENT · PRODUCT &amp; INNOVATION SPECIALIST</text>
+<text class="t" x="56" y="98" font-size="15" letter-spacing="0.6" fill="#0B3AA4" opacity=".7">Aug 2026 – present · Dhaka</text>
+<rect x="941.7" y="46" width="202.3" height="36" rx="18" fill="#0B3AA4"/><circle cx="963.7" cy="64" r="5" fill="#5BE49B"/>
+<text class="t" x="977.7" y="69.5" font-size="15" font-weight="600" fill="#fff">Live · hireamind.ai</text>
+<text class="t" x="54" y="160" font-size="50" letter-spacing="-2" fill="#0A1F5C">Hire-a-Mind</text>
+<text class="t" x="56" y="194" font-size="21" font-weight="600" fill="#0B3AA4">B2B AI hiring platform</text>
+<text class="t" x="56" y="230" font-size="17.5" fill="#0A1F5C" opacity=".82">AI writes the job, screens every CV and interviews every applicant, then hands the team scored</text>
+<text class="t" x="56" y="256" font-size="17.5" fill="#0A1F5C" opacity=".82">findings. I own it end to end, from specs and prototypes to launch with 4 engineers and QA.</text>
+<rect x="56" y="300" width="167.0" height="56" rx="12" fill="#fff" fill-opacity=".6"/>
+<text class="t" x="76" y="327" font-size="21" font-weight="700" fill="#0B3AA4">5.0 / 5</text>
+<text class="t" x="76" y="346" font-size="13.5" fill="#0A1F5C" opacity=".75">on Product Hunt</text>
+<rect x="237.0" y="300" width="265.4" height="56" rx="12" fill="#fff" fill-opacity=".6"/>
+<text class="t" x="257.0" y="327" font-size="21" font-weight="700" fill="#0B3AA4">End to end</text>
+<text class="t" x="257.0" y="346" font-size="13.5" fill="#0A1F5C" opacity=".75">specs → prototypes → launch</text>
+<rect x="516.4" y="300" width="216.2" height="56" rx="12" fill="#fff" fill-opacity=".6"/>
+<text class="t" x="536.4" y="327" font-size="21" font-weight="700" fill="#0B3AA4">4 eng + QA</text>
+<text class="t" x="536.4" y="346" font-size="13.5" fill="#0A1F5C" opacity=".75">shipped with the team</text>
+</svg>
