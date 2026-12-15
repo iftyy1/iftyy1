@@ -1,5 +1,5 @@
 <a href="https://ifty.me">
-  <img src="./hero.svg" alt="Ifty — I turn LLMs into products people use. AI product manager and engineer in Dhaka." width="100%" />
+  <img src="https://cdn.jsdelivr.net/gh/iftyy1/iftyy1@main/hero.svg" alt="Ifty — I turn LLMs into products people use. AI product manager and engineer in Dhaka." width="100%" />
 </a>
 
 <p align="center">
